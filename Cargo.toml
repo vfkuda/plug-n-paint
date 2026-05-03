@@ -1,0 +1,11 @@
+[workspace]
+
+members = [
+"image_processor",
+"blur_plugin",
+"mirror_plugin"
+]
+resolver = "2"
+
+[workspace.dependencies]
+#
